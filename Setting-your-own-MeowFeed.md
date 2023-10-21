@@ -1,6 +1,6 @@
 Welcome to the meowFeed wiki!
 instructions on Setting your own MeowFeed : 
-first the smart cat feeder:
+
 1. using Arduino ide flash this file first to your esp32 board to calibrate the load cell [Calibration.ino](https://github.com/Moaad98/meowFeed/blob/main/load%20cell%20setup/Calibration.ino) see the instructions that will be shown in the serial monitor and save the calibration value . 
 2. using Arduino ide flash the image file [sketch_oct1b.ino](https://github.com/Moaad98/meowFeed/blob/main/Servo%20plus%20load%20cell/sketch_oct1b.ino)
 into your esp32 board but first, change the wifi credentials,and change the calibration value to the value from step 1 .
