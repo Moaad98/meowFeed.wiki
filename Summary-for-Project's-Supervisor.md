@@ -1,4 +1,5 @@
 Summary for Project's Supervisor
+
 problem : as a computer science student I spend most of my day at the campus and sometimes I do not have the time to go back to my apartment to feed my cat mid day .
 solution : smart cat feeder that using it you can feed your cat remotely.  
 
@@ -9,6 +10,7 @@ and from there we began our search for a way to make controlling the servo work 
 
 time : 5 hours.
 
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/fdd06bc3-29f4-4129-a48b-1cd091360d29)
 
 
 
@@ -23,8 +25,8 @@ then we had a major problem: after testing the feeder with real cat food some fo
 
 time : almost a week - each day at least 5 hours .
 
-
-
+![WhatsApp Image 2023-10-22 at 20 14 40](https://github.com/Moaad98/meowFeed/assets/18658594/754c554d-57e8-4a24-973d-df1c66255a05)
+![WhatsApp Image 2023-10-22 at 20 15 15](https://github.com/Moaad98/meowFeed/assets/18658594/0f01aee8-b65b-44c6-b1a9-d762c4168125)
 
 
 
@@ -38,6 +40,7 @@ after testing the servo motor movement remotely, we understand that blynk offers
 time : 2 days - each day 5 hours at least.
 
 
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/34c82bf5-c25b-4a97-a6d3-843f2f7e2754)
 
 
 
@@ -50,6 +53,11 @@ construction of the feeder v2:
 
 after facing many problems in the construction of the feeder v1 and the final product was not good enough and was so simple  we contacted , Roi - our project's supervisor and we decided to add portion control feature and camera integration and Roi suggested to us to 3d print the feeder for better design and that is what we did , at first we spent many hours trying to design the feeder in 3d design softwares we used shapr3d app (ipad) and onshape online software , we spent hours trying to learn how to use these softwares and we succeeded to design part of the project but we are not experienced with this, so we asked some friend about this and he told us for us it is best to find some premade stl files online unless we want to print multiple times, and after intense search we found something we can print.
 We found it on a site called ThingiVerse.  
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/1fc2a1a7-0278-4491-aff3-2eac5c76e20e)
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/1fc55792-ee54-468d-914a-2d24e413c8cc)
+
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/1e4a3f70-dce6-4671-bb27-658cd5716a5c)
+
 
 for the portion control feature and camera integration we ordered additional hardware .
 
@@ -66,15 +74,19 @@ time: 5 days each day at least 8 hours.
 
 
 
-
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/23d4b107-14ed-4755-a1ab-89b512a8c1f8)
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/cbc74034-66a1-4c00-bd1a-e371b812ed5a)
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/266b0951-6b13-455a-93e2-b518eb1eb61c)
 
 
 
 building the app v2: 
 First we brainstormed and sketched the app design on paper (digital paper - Ipad) including the classes, tables and functions - diagrams we needed, we started to build the Android app using Android Studio and because we took 200 hours Android app development course in the summer, working on the app was smooth . 
+
 the Setup: 
 first time entering the app you have to input your name and your cat's name and adding the cat's image from your gallery these values later used in the main screen .
 problem we faced during implementing adding image feature was that the image was saved in the cache so every time we exited the app the image path was not valid so we implemented the adding image feature to get the image from the external storage and save it to the internal storage of the app.
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/72013202-0dfa-4950-8654-21fcefb0af91)
 
 
 Main Screen:
@@ -85,6 +97,13 @@ when feeding your cat the user can see random gif of a cat waiting before feedin
 on the bottom appears a scale - a live scale , that through it you can see the exact weight of the food dispensed to the plate in real time (every 10 sec it refreshes)
 3 buttons to take you to different activities:
 cat cam , food intake, feeding guidelines.
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/2fd2c8fe-b3a6-4209-9e8d-6c52005a6b2b)
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/c79ed420-733b-41ea-a25c-124bff713ce7)
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/97793c0c-1b15-43c3-b56f-4511ba1ee79d)
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/f93832e4-8ae2-44ad-83e0-1ebeb844e2ad)
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/892acb4c-68f8-4960-a0ca-8d9096df2787)
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/577fdc59-4bac-46a9-acbe-c86a92eb44d2)
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/cba58c9b-a5db-4ebe-9e9b-1bf1a3705274)
 
 
 
@@ -95,12 +114,15 @@ we implemented it using data base that stores every time we feed the cat the wei
 we calculated the eaten value based on the previous values of last feeding operation data. 
 here is the equation : toupdate.getTotalWeight()-(meow.getTotalWeight()-meow.getDispensed())  - meow is the previous feeding details.
 
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/407a02a9-3b83-4ca0-9cce-be45ef6c0201)
+
 
 
 
 feeding guidelines screen:
 here you can see feeding guidelines for your cat and you can learn more by pressing learn more and it will take you to a cat diet expert video on youtube.
 
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/c6b5162e-faac-4a31-bff6-3a8c772188c1)
 
 
 
@@ -122,6 +144,9 @@ but then we found out that when we open the local ip address of the camera to vi
 
 
 time : 13 days - each day at least 10 hours .
+
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/ecbcb000-3b80-4d30-9f5c-6d6f143c3daf)
+![image](https://github.com/Moaad98/meowFeed/assets/18658594/d4f30344-b258-4d6b-82cb-67c11503e130)
 
 
 
