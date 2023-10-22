@@ -4,7 +4,7 @@ problem : as a computer science student I spend most of my day at the campus and
 solution : smart cat feeder that using it you can feed your cat remotely.  
 
 stage 1 : after watching many youtube videos that use arduino boards and servo motors we began our design process we saw that in order to make our feeder we need arduino board and servo motor so we began looking up the hardware and the different types of it we picked esp32 board, we ordered the hardware online .
-when the hardware arrived we began to explore the way it does work with explored the arduino ide and watched many tutorials on how to connect the servo to the esp32 board and how it controls it .
+when the hardware arrived we began to explore the way it does work with exploring the arduino ide to with it you can install sketches on the esp32 board and watched many tutorials on how to connect the servo to the esp32 board and how it controls it .
 and from there we began our search for a way to make controlling the servo work remotly and here we were introduced to blynk .
 
 
